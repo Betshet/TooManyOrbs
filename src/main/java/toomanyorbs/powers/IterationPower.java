@@ -7,6 +7,8 @@ import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
 import com.megacrit.cardcrawl.orbs.AbstractOrb;
 import toomanyorbs.orbs.Disease;
 import toomanyorbs.orbs.Rot;
+import toomanyorbs.orbs.Static;
+import toomanyorbs.orbs.Toxic;
 
 import static toomanyorbs.TooManyOrbs.makeID;
 
@@ -29,10 +31,10 @@ public class IterationPower extends BasePower {
             switch (AbstractDungeon.cardRandomRng.random(0, 1))
             {
                 case 0:
-                    addToBot(new ChannelAction(new Rot()));
+                    addToBot(new ChannelAction(new Static()));
                     break;
                 case 1:
-                    addToBot(new ChannelAction(new Disease()));
+                    addToBot(new ChannelAction(new Toxic()));
                     break;
             }
         }

@@ -20,7 +20,7 @@ import static toomanyorbs.TooManyOrbs.makeID;
 public class TrojanPower extends BasePower {
     public static final String POWER_ID = makeID("TrojanPower");
     private static final PowerType TYPE = PowerType.BUFF;
-    private static final boolean TURN_BASED = false;
+    private static final boolean TURN_BASED = true;
 
 
     //The only thing TURN_BASED controls is the color of the number on the power icon.

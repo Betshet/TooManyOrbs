@@ -88,7 +88,7 @@
 
   "toomanyorbs:Trojan": {
     "NAME": "Trojan",
-    "DESCRIPTION": "When you play a Skill, Channel a random Orb. When you play an Attack, toomanyorbs:Call your next Orb."
+    "DESCRIPTION": "This turn, when you play a Skill, Channel a random Orb. When you play an Attack, toomanyorbs:Call your next Orb."
 
   },
 

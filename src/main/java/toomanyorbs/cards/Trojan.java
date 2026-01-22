@@ -22,7 +22,7 @@ public class Trojan extends BaseCard {
 
     private static final CardStats info = new CardStats(
             CardColor.BLUE, //The card color. If you're making your own character, it'll look something like this. Otherwise, it'll be CardColor.RED or similar for a basegame character color.
-            CardType.POWER, //The type. ATTACK/SKILL/POWER/CURSE/STATUS
+            CardType.SKILL, //The type. ATTACK/SKILL/POWER/CURSE/STATUS
             CardRarity.RARE, //Rarity. BASIC is for starting cards, then there's COMMON/UNCOMMON/RARE, and then SPECIAL and CURSE. SPECIAL is for cards you only get from events. Curse is for curses, except for special curses like Curse of the Bell and Necronomicurse.
             CardTarget.SELF, //The target. Single target is ENEMY, all enemies is ALL_ENEMY. Look at cards similar to what you want to see what to use.
             3 //The card's base cost. -1 is X cost, -2 is no cost for unplayable cards like curses, or Reflex.
@@ -42,18 +42,5 @@ public class Trojan extends BaseCard {
     @Override
     public void use(AbstractPlayer player, AbstractMonster monster) {
         addToBot( new ApplyPowerAction(player, player, new TrojanPower(player, this.magicNumber)));
-    }
-
-    @Override
-    public void applyPowers() {
-        if(this.upgraded) {
-            AbstractPower focus = AbstractDungeon.player.getPower(FocusPower.POWER_ID);
-            if (focus != null) {
-                this.magicNumber = CHANNEL + focus.amount;
-            }
-
-            isMagicNumberModified = magicNumber != baseMagicNumber;
-        }
-        super.applyPowers();
     }
 }

@@ -31,7 +31,7 @@ public class Static extends BaseOrb {
         this.name = orbString.NAME;
         this.baseEvokeAmount = 1;
         this.evokeAmount = this.baseEvokeAmount;
-        this.basePassiveAmount = 2;
+        this.basePassiveAmount = 1;
         this.passiveAmount = this.basePassiveAmount;
         updateDescription();
         this.channelAnimTimer = 0.5F;

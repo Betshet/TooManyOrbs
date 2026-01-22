@@ -1,11 +1,4 @@
 {
-  "toomanyorbs:PowerID": {
-    "NAME": "Ultimate Power",
-    "DESCRIPTIONS": [
-      "You are Very Cool and Strong."
-    ]
-  },
-
   "toomanyorbs:AllocatePower": {
     "NAME": "Allocate Memory",
     "DESCRIPTIONS": [
@@ -26,8 +19,8 @@
     "NAME": "Iteration",
     "DESCRIPTIONS": [
       "#yChannel either #b",
-      " #yDisease or #b",
-      " #yRot at the start of your turn."
+      " #yStatic or #b",
+      " #yToxic at the start of your turn."
     ]
   },
 
