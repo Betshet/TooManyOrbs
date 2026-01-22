@@ -1,0 +1,120 @@
+[
+  {
+    "PROPER_NAME": "This is displayed in the tooltip.",
+    "NAMES": [
+      "these",
+      "are",
+      "detected",
+      "in",
+      "the",
+      "text"
+    ],
+    "DESCRIPTION": "This is displayed in the tooltip. Spaces should not be used be avoided in NAMES, with the exception of multi-word keywords (see next entry)."
+  },
+  {
+    "PROPER_NAME": "Multiword Keyword",
+    "NAMES": [
+      "multiword keyword",
+      "multiword_keyword",
+      "multiword_keywords"
+    ],
+    "DESCRIPTION": "Make sure the first element in NAMES has no underscores. The rest should use _ in the place of spaces. In card text, you'll use the underscore versions."
+  },
+
+  {
+    "PROPER_NAME": "Pink",
+    "NAMES": [
+      "pink"
+    ],
+    "DESCRIPTION": "Using the COLOR field, this keyword is colored pink instead of the normal keyword color.",
+    "COLOR": "fc83da"
+  },
+
+  {
+    "PROPER_NAME": "Disease",
+    "NAMES": [
+      "Disease"
+    ],
+    "DESCRIPTION": "Orb: Apply #yVulnerable to a random enemy. When #yEvoked, gain #yStrength."
+  },
+
+  {
+    "PROPER_NAME": "Rot",
+    "NAMES": [
+      "Rot"
+    ],
+    "DESCRIPTION": "Orb: Apply #yWeak to a random enemy. When #yEvoked, gain #yDexterity."
+  },
+
+  {
+    "PROPER_NAME": "Cloud",
+    "NAMES": [
+      "Cloud"
+    ],
+    "DESCRIPTION": "Orb: Exhaust a random card in hand. When #yEvoked, play the exhausted card twice."
+  },
+
+  {
+    "PROPER_NAME": "Virus",
+    "NAMES": [
+      "Virus"
+    ],
+    "DESCRIPTION": "Orb: Apply #yLock-On to all enemies. When #yEvoked, draw cards."
+  },
+
+  {
+    "PROPER_NAME": "Circuit",
+    "NAMES": [
+      "Circuit"
+    ],
+    "DESCRIPTION": "Orb: Gain #yFocus. When #yEvoked, trigger the passives of all orbs."
+  },
+
+  {
+    "PROPER_NAME": "Leech",
+    "NAMES": [
+      "Leech"
+    ],
+    "DESCRIPTION": "Orb: Deal damage, then heal based on damage dealt."
+  },
+
+  {
+    "PROPER_NAME": "Random Access Memory",
+    "NAMES": [
+      "Random Access Memory"
+    ],
+    "DESCRIPTION": "Orb: Create #yRAM in hand. When #yEvoked, upgrade all #yRAM."
+  },
+
+  {
+    "PROPER_NAME": "Call",
+    "NAMES": [
+      "Call"
+    ],
+    "DESCRIPTION": "Trigger the passive effect of an Orb."
+  },
+
+  {
+    "PROPER_NAME": "Sharp",
+    "NAMES": [
+      "Sharp"
+    ],
+    "DESCRIPTION": "Orb: Boosts #yClaws. When #yEvoked, create a #yClaw."
+  },
+
+  {
+    "PROPER_NAME": "Static",
+    "NAMES": [
+      "Static"
+    ],
+    "DESCRIPTION": "Orb: Gain #yThorns. When #yEvoked, gain #yBuffer."
+  },
+
+  {
+    "PROPER_NAME": "Toxic",
+    "NAMES": [
+      "Toxic"
+    ],
+    "DESCRIPTION": "Orb: Apply #yPoison. When #yEvoked, double the smallest #yPoison amount."
+  }
+]

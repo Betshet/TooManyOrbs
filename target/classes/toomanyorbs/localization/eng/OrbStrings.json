@@ -1,0 +1,84 @@
+{
+  "toomanyorbs:Disease": {
+    "NAME": "Disease",
+    "DESCRIPTION": [
+      "#yPassive: At the end of turn, apply #b",
+      " #yVulnerable to a random enemy. NL #yEvoke: Gain #b",
+      " #yStrength. At the end of turn, lose #b",
+      " #yStrength."
+    ]
+  },
+
+  "toomanyorbs:Rot": {
+    "NAME": "Rot",
+    "DESCRIPTION": [
+      "#yPassive: At the end of turn, apply #b",
+      " #yWeak to a random enemy. NL #yEvoke: Gain #b",
+      " #yDexterity. At the end of turn, lose #b",
+      " #yDexterity."
+    ]
+  },
+
+  "toomanyorbs:Leech": {
+    "NAME": "Leech",
+    "DESCRIPTION": [
+      "#yPassive: At the end of turn, deal #b",
+      " damage to a random enemy.  NL #yEvoke: Gain HP equal to the total unblocked damage dealt by this orb. Current damage : #b"
+    ]
+  },
+
+  "toomanyorbs:Circuit": {
+    "NAME": "Circuit",
+    "DESCRIPTION": [
+      "#yPassive: At the start of turn, gain #b",
+      " #yFocus for that turn. Unaffected by #yFocus.  NL #yEvoke: #yCall all orbs."
+    ]
+  },
+
+  "toomanyorbs:Sharp": {
+    "NAME": "Sharp",
+    "DESCRIPTION": [
+      "#yPassive: At the end of turn, increase the damage of ALL #yClaw cards by #b",
+      " this combat. NL #yEvoke: Add a #yClaw to your hand (with all Claw damage increases)."
+    ]
+  },
+
+  "toomanyorbs:Virus": {
+    "NAME": "Virus",
+    "DESCRIPTION": [
+      "#yPassive: At the start of turn, apply #b",
+      " #yLock-On to all enemies. NL #yEvoke: Draw a card."
+    ]
+  },
+
+  "toomanyorbs:Cloud": {
+    "NAME": "Cloud",
+    "DESCRIPTION": [
+      "#yPassive: When channeled, #yExhaust a random card in hand, except #yStatus or #yCurse cards. NL #yEvoke: Play the exhausted card twice on a random target. Exhausted card : #b"
+    ]
+  },
+
+  "toomanyorbs:Toxic": {
+    "NAME": "Toxic",
+    "DESCRIPTION": [
+      "#yPassive: At the end of turn, apply #b",
+      " #yPoison to a random enemy. NL #yEvoke: Double the #yPoison of the enemy with the smallest amount. If they have #yLock-On, triple it instead."
+    ]
+  },
+
+  "toomanyorbs:Static": {
+    "NAME": "Static",
+    "DESCRIPTION": [
+      "#yPassive: At the end of turn, gain #b",
+      " #yThorns. NL #yEvoke: Gain #b1 #yBuffer ( unaffected by #yFocus )."
+    ]
+  },
+
+  "toomanyorbs:RAM": {
+    "NAME": "Random Access Memory",
+    "DESCRIPTION": [
+      "#yPassive: At the start of turn, add #b",
+      " #yRAM to your hand. NL #yEvoke: Upgrade all #yRAM in hand."
+    ]
+  }
+}

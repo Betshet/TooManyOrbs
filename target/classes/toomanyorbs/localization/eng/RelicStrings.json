@@ -1,0 +1,17 @@
+{
+  "toomanyorbs:GlitchedChipRelic": {
+    "NAME": "Glitched Chip",
+    "FLAVOR": "You insert the memory chip. Every so often, it unlocks a memory you don't recognize....",
+    "DESCRIPTIONS": [
+      "Every 2 turns, #yChannel a random Orb."
+    ]
+  },
+
+  "toomanyorbs:SlotLeverRelic": {
+    "NAME": "Slot Lever",
+    "FLAVOR": "Let's go gambling!",
+    "DESCRIPTIONS": [
+      "The first time each turn that you #yChannel a #yRandom #yOrb, gain [E] ."
+    ]
+  }
+}

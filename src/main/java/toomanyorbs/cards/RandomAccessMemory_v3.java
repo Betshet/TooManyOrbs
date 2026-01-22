@@ -1,0 +1,92 @@
+package toomanyorbs.cards;
+
+import com.megacrit.cardcrawl.actions.common.GainEnergyAction;
+import com.megacrit.cardcrawl.actions.defect.ChannelAction;
+import com.megacrit.cardcrawl.actions.defect.IncreaseMaxOrbAction;
+import com.megacrit.cardcrawl.cards.AbstractCard;
+import com.megacrit.cardcrawl.characters.AbstractPlayer;
+import com.megacrit.cardcrawl.monsters.AbstractMonster;
+import com.megacrit.cardcrawl.orbs.AbstractOrb;
+import toomanyorbs.TooManyOrbs;
+import toomanyorbs.util.CardStats;
+
+public class RandomAccessMemory_v3 extends BaseCard {
+
+    public static final String ID = makeID("RandomAccessMemory_v3");
+
+    private static final CardStats info = new CardStats(
+            CardColor.COLORLESS, //The card color. If you're making your own character, it'll look something like this. Otherwise, it'll be CardColor.RED or similar for a basegame character color.
+            CardType.SKILL, //The type. ATTACK/SKILL/POWER/CURSE/STATUS
+            CardRarity.SPECIAL, //Rarity. BASIC is for starting cards, then there's COMMON/UNCOMMON/RARE, and then SPECIAL and CURSE. SPECIAL is for cards you only get from events. Curse is for curses, except for special curses like Curse of the Bell and Necronomicurse.
+            CardTarget.SELF, //The target. Single target is ENEMY, all enemies is ALL_ENEMY. Look at cards similar to what you want to see what to use.
+            0 //The card's base cost. -1 is X cost, -2 is no cost for unplayable cards like curses, or Reflex.
+    );
+
+    //These will be used in the constructor. Technically you can just use the values directly,
+    //but constants at the top of the file are easy to adjust.
+    private static final int CHANNEL = 0;
+    private static final int UPG_CHANNEL = 1;
+
+    public RandomAccessMemory_v3() {
+        super(ID, info);
+        this.isEthereal = true;
+        this.setExhaust(true);
+        setMagic(CHANNEL,UPG_CHANNEL);
+    }
+
+    public RandomAccessMemory_v3(int upgrades) {
+        super(ID, info);
+        this.isEthereal = true;
+        this.setExhaust(true);
+        setMagic(CHANNEL,UPG_CHANNEL);
+
+        this.timesUpgraded = upgrades;
+    }
+
+    @Override
+    public void use(AbstractPlayer player, AbstractMonster monster) {
+
+        addToBot(new GainEnergyAction(1) );
+        if(this.upgraded)
+        {
+            for (int i = 0; i < magicNumber; i++)
+            {
+                addToBot((new IncreaseMaxOrbAction(this.magicNumber)));
+            }
+        }
+    }
+
+    @Override
+    public void upgrade() {
+        upgradeMagicNumber(UPG_CHANNEL);
+        this.timesUpgraded++;
+        this.upgraded = true;
+        this.name = cardStrings.NAME + "+" + this.timesUpgraded;
+        initializeTitle();
+
+        if (this.upgradesDescription)
+        {
+            if (cardStrings.UPGRADE_DESCRIPTION == null)
+            {
+                TooManyOrbs.logger.error("Card " + cardID + " upgrades description and has null upgrade description.");
+            }
+            else
+            {
+                this.rawDescription = cardStrings.UPGRADE_DESCRIPTION;
+            }
+        }
+
+        this.initializeDescription();
+    }
+
+    @Override
+    public boolean canUpgrade()
+    {
+        return true;
+    }
+
+    @Override
+    public AbstractCard makeCopy() {
+        return new RandomAccessMemory_v3(this.timesUpgraded);
+    }
+}

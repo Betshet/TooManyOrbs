@@ -1,0 +1,66 @@
+{
+  "${modID}:PowerID": {
+    "NAME": "Ultimate Power",
+    "DESCRIPTIONS": [
+      "You are Very Cool and Strong."
+    ]
+  },
+
+  "${modID}:AllocatePower": {
+    "NAME": "Allocate Memory",
+    "DESCRIPTIONS": [
+      "#yChannel #b",
+      " random Orb(s) at the start of your turn."
+    ]
+  },
+
+  "${modID}:CircuitPower": {
+    "NAME": "Circuit",
+    "DESCRIPTIONS": [
+      "Lose #b",
+      " #yFocus at the end of your turn."
+    ]
+  },
+
+  "${modID}:IterationPower": {
+    "NAME": "Iteration",
+    "DESCRIPTIONS": [
+      "#yChannel either #b",
+      " #yDisease or #b",
+      " #yRot at the start of your turn."
+    ]
+  },
+
+  "${modID}:PathfindingPower": {
+    "NAME": "Pathfinding",
+    "DESCRIPTIONS": [
+      "When you #yChannel an Orb you have not yet channeled this combat, gain #b",
+      " Orb slots."
+    ]
+  },
+
+  "${modID}:LauncherPower": {
+    "NAME": "Launcher",
+    "DESCRIPTIONS": [
+      "When you Channel an Orb, deal #b",
+      " damage to ALL enemies."
+    ]
+  },
+
+  "${modID}:TrojanPower": {
+    "NAME": "Trojan",
+    "DESCRIPTIONS": [
+      "When you play a Skill, #yChannel #b",
+      " random Orbs. When you play an Attack, #yCall your next Orb #b",
+      " times."
+    ]
+  },
+
+  "${modID}:NestedLoopsPower": {
+    "NAME": "NestedLoopsPower",
+    "DESCRIPTIONS": [
+      "At the start of your turn, add #b",
+      " #yLoop to your draw pile."
+    ]
+  }
+}

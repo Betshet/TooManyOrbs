@@ -1,0 +1,11 @@
+{
+  "modid": "toomanyorbs",
+  "name": "Too many orbs",
+  "author_list": ["Betshet"],
+  "description": "Too many orbs is a mod for the Defect, that adds a whole bunch of new orbs, some new relics, and replaces some of the cards in the Defect pool.",
+  "version": "0.0.1",
+  "sts_version": "12-18-2022",
+  "mts_version": "3.30.0",
+  "dependencies": ["basemod", "stslib"],
+  "update_json": ""
+}

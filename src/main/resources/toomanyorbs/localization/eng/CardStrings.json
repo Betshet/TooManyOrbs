@@ -1,0 +1,115 @@
+{
+  "${modID}:ExampleCard": {
+    "NAME": "Name",
+    "DESCRIPTION": "Description. NL Second line.",
+    "UPGRADE_DESCRIPTION": "This will automatically be used if the card is upgraded. Remove it if unneeded.",
+    "EXTENDED_DESCRIPTION": [
+      "You can put more text in here.",
+      "If you need to use it for stuff.",
+      "Blizzard is a good example for this."
+    ]
+  },
+
+  "${modID}:AllocateMemory": {
+    "NAME": "Allocate Memory",
+    "DESCRIPTION": "At the start of your turn, Channel !M! random Orb.",
+    "UPGRADE_DESCRIPTION": "At the start of your turn, Channel !M! random Orbs."
+  },
+
+  "${modID}:RandomAccessMemory_v1": {
+    "NAME": "RAM",
+    "DESCRIPTION": "Ethereal. NL Deal !D! damage. Can be upgraded any number of times. NL Exhaust."
+  },
+
+  "${modID}:RandomAccessMemory_v2": {
+    "NAME": "RAM",
+    "DESCRIPTION": "Ethereal. NL Gain !B! block. Can be upgraded any number of times. NL Exhaust."
+  },
+
+  "${modID}:RandomAccessMemory_v3": {
+    "NAME": "RAM",
+    "DESCRIPTION": "Ethereal. NL Gain [B].  Can be upgraded any number of times. NL Exhaust.",
+    "UPGRADE_DESCRIPTION": "Ethereal. NL Gain [B]. Gain !M! Orb slots. Can be upgraded any number of times. NL Exhaust."
+  },
+
+  "${modID}:Adaptability": {
+    "NAME": "Adaptability",
+    "DESCRIPTION": "Deal !D! damage. NL If the enemy intends to attack, Channel !M! ${modID}:Rot. Otherwise, Channel !M! ${modID}:Disease."
+  },
+
+  "${modID}:Iteration": {
+    "NAME": "Iteration",
+    "DESCRIPTION": "Channel either !M! ${modID}:Static or !M! ${modID}:Toxic. Next turn, Channel either !M! ${modID}:Static or !M! ${modID}:Toxic."
+  },
+
+  "${modID}:Hack": {
+    "NAME": "Hack",
+    "DESCRIPTION": "Channel !M! ${modID}:Virus and !M! ${modID}:Circuit. Add a Dazed into your draw pile. NL Exhaust",
+    "UPGRADE_DESCRIPTION": "Channel !M! ${modID}:Virus and !M! ${modID}:Circuit. Add a Dazed into your draw pile."
+  },
+
+  "${modID}:Jackpot": {
+    "NAME": "Jackpot",
+    "DESCRIPTION": "Channel X random orbs. NL Exhaust.",
+    "UPGRADE_DESCRIPTION": "Channel X+1 random orbs. NL Exhaust."
+  },
+
+  "${modID}:Scan": {
+    "NAME": "Scan",
+    "DESCRIPTION": "Channel !M! random orb for each enemy.",
+    "UPGRADE_DESCRIPTION": "Channel !M! random orb for each enemy. Affected by Focus."
+  },
+
+  "${modID}:Dematerialize": {
+    "NAME": "Dematerialize",
+    "DESCRIPTION": "Channel !M! ${modID}:Cloud for each other card in hand, then draw the same number of cards. NL Exhaust."
+  },
+
+  "${modID}:Append": {
+    "NAME": "Append",
+    "DESCRIPTION": "Gain !${modID}:C! Orb slot. NL If you've Channeled !M! Orbs this turn, Channel !${modID}:C! Random Access Memory."
+  },
+
+  "${modID}:Pathfinding": {
+    "NAME": "Pathfinding",
+    "DESCRIPTION": "When you Channel an Orb you have not yet channeled this combat, gain !M! Orb slot.",
+    "UPGRADE_DESCRIPTION": "Innate. NL When you Channel an Orb you have not yet channeled this combat, gain !M! Orb slot."
+  },
+
+  "${modID}:CreativeBurst": {
+    "NAME": "Creative Burst",
+    "DESCRIPTION": "Gain !M! Focus, Channel 1 random Orb, Call it, Evoke it, then lose !M! Focus."
+  },
+
+  "${modID}:Launcher": {
+    "NAME": "Launcher",
+    "DESCRIPTION": "When you Channel an Orb, deal !M! damage to ALL enemies."
+  },
+
+  "${modID}:Trojan": {
+    "NAME": "Trojan",
+    "DESCRIPTION": "When you play a Skill, Channel a random Orb. When you play an Attack, ${modID}:Call your next Orb."
+
+  },
+
+  "${modID}:Lacerate": {
+    "NAME": "Lacerate",
+    "DESCRIPTION": "Deal !D! damage. Channel a ${modID}:Sharp and ${modID}:Call it."
+  },
+
+  "${modID}:FullArsenal": {
+    "NAME": "Full Arsenal",
+    "DESCRIPTION": "Can only be played if you have 3 or more unique Orbs. Deal !D! damage and apply !M! Lock-On."
+  },
+
+  "${modID}:Accelerate": {
+    "NAME": "Accelerate",
+    "DESCRIPTION": "Deal !D! damage. NL If you have an empty Orb slot, Channel !M! random orb. If not, gain [B]."
+  },
+
+  "${modID}:NestedLoops": {
+    "NAME": "Nested Loops",
+    "DESCRIPTION": "At the start of your turn, add a *Loop to your draw pile.",
+    "UPGRADE_DESCRIPTION": "At the start of your turn, add a *Loop to your hand."
+  }
+}
