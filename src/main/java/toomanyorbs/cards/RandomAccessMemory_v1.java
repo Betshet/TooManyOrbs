@@ -27,7 +27,7 @@ public class RandomAccessMemory_v1 extends BaseCard {
 
     public RandomAccessMemory_v1() {
         super(ID, info);
-        this.isEthereal = true;
+        this.setSelfRetain(true);
         this.setExhaust(true);
 
         setDamage(DAMAGE,UPG_DAMAGE);
@@ -35,7 +35,7 @@ public class RandomAccessMemory_v1 extends BaseCard {
 
     public RandomAccessMemory_v1(int upgrades) {
         super(ID, info);
-        this.isEthereal = true;
+        this.setSelfRetain(true);
         this.setExhaust(true);
         setDamage(DAMAGE,UPG_DAMAGE);
 

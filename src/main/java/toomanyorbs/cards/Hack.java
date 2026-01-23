@@ -1,6 +1,7 @@
 package toomanyorbs.cards;
 
 import com.megacrit.cardcrawl.actions.common.ApplyPowerAction;
+import com.megacrit.cardcrawl.actions.common.GainBlockAction;
 import com.megacrit.cardcrawl.actions.common.MakeTempCardInDrawPileAction;
 import com.megacrit.cardcrawl.actions.defect.ChannelAction;
 import com.megacrit.cardcrawl.actions.unique.AddCardToDeckAction;
@@ -8,6 +9,9 @@ import com.megacrit.cardcrawl.cards.status.Dazed;
 import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
+import com.megacrit.cardcrawl.orbs.AbstractOrb;
+import toomanyorbs.actions.CallAction;
+import toomanyorbs.actions.TriggerSpecificOrbPassiveAction;
 import toomanyorbs.orbs.Circuit;
 import toomanyorbs.orbs.Disease;
 import toomanyorbs.orbs.Rot;
@@ -30,11 +34,12 @@ public class Hack extends BaseCard {
     //These will be used in the constructor. Technically you can just use the values directly,
     //but constants at the top of the file are easy to adjust.
     private static final int CHANNEL = 1;
-
+    private static final int BLOCK = 7;
+    private static final int UPG_BLOCK = 10;
 
     public Hack() {
         super(ID, info);
-
+        setBlock(BLOCK,UPG_BLOCK);
         setMagic(CHANNEL);
         setExhaust(true);
     }
@@ -42,15 +47,10 @@ public class Hack extends BaseCard {
     @Override
     public void use(AbstractPlayer player, AbstractMonster monster) {
 
-        addToBot(new ChannelAction(new Circuit()));
-        addToBot(new ChannelAction(new Virus()));
-        addToBot(new MakeTempCardInDrawPileAction(new Dazed(), 1, true, false));
-    }
+        addToBot(new GainBlockAction(player, this.block));
 
-    @Override
-    public void upgrade()
-    {
-        super.upgrade();
-        setExhaust(false);
+        AbstractOrb newOrb = new Virus();
+        addToBot(new ChannelAction(newOrb));
+        addToBot(new CallAction(newOrb));
     }
 }

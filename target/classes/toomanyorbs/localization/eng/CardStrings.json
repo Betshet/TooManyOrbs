@@ -1,35 +1,24 @@
 {
-  "toomanyorbs:ExampleCard": {
-    "NAME": "Name",
-    "DESCRIPTION": "Description. NL Second line.",
-    "UPGRADE_DESCRIPTION": "This will automatically be used if the card is upgraded. Remove it if unneeded.",
-    "EXTENDED_DESCRIPTION": [
-      "You can put more text in here.",
-      "If you need to use it for stuff.",
-      "Blizzard is a good example for this."
-    ]
-  },
-
   "toomanyorbs:AllocateMemory": {
     "NAME": "Allocate Memory",
     "DESCRIPTION": "At the start of your turn, Channel !M! random Orb.",
-    "UPGRADE_DESCRIPTION": "At the start of your turn, Channel !M! random Orbs."
+    "UPGRADE_DESCRIPTION": "At the start of your turn, Channel !M! random Orb."
   },
 
   "toomanyorbs:RandomAccessMemory_v1": {
     "NAME": "RAM",
-    "DESCRIPTION": "Ethereal. NL Deal !D! damage. Can be upgraded any number of times. NL Exhaust."
+    "DESCRIPTION": "Retain. NL Deal !D! damage. Can be upgraded any number of times. NL Exhaust."
   },
 
   "toomanyorbs:RandomAccessMemory_v2": {
     "NAME": "RAM",
-    "DESCRIPTION": "Ethereal. NL Gain !B! block. Can be upgraded any number of times. NL Exhaust."
+    "DESCRIPTION": "Retain. NL Gain !B! block. Can be upgraded any number of times. NL Exhaust."
   },
 
   "toomanyorbs:RandomAccessMemory_v3": {
     "NAME": "RAM",
-    "DESCRIPTION": "Ethereal. NL Gain [B].  Can be upgraded any number of times. NL Exhaust.",
-    "UPGRADE_DESCRIPTION": "Ethereal. NL Gain [B]. Gain !M! Orb slots. Can be upgraded any number of times. NL Exhaust."
+    "DESCRIPTION": "Retain. NL Gain [B].  Can be upgraded any number of times. NL Exhaust.",
+    "UPGRADE_DESCRIPTION": "Retain. NL Gain [B]. Gain !M! Orb slots. Can be upgraded any number of times. NL Exhaust."
   },
 
   "toomanyorbs:Adaptability": {
@@ -39,25 +28,26 @@
 
   "toomanyorbs:Iteration": {
     "NAME": "Iteration",
-    "DESCRIPTION": "Channel either !M! toomanyorbs:Static or !M! toomanyorbs:Toxic. Next turn, Channel either !M! toomanyorbs:Static or !M! toomanyorbs:Toxic."
+    "DESCRIPTION": "Channel either !M! toomanyorbs:Static or !M! toomanyorbs:Toxic. Next turn, Channel either !M! toomanyorbs:Static or !M! toomanyorbs:Toxic. NL Exhaust.",
+    "UPGRADE_DESCRIPTION": "Channel either !M! toomanyorbs:Static or !M! toomanyorbs:Toxic. Next turn, Channel either !M! toomanyorbs:Static or !M! toomanyorbs:Toxic."
+
   },
 
   "toomanyorbs:Hack": {
     "NAME": "Hack",
-    "DESCRIPTION": "Channel !M! toomanyorbs:Virus and !M! toomanyorbs:Circuit. Add a Dazed into your draw pile. NL Exhaust",
-    "UPGRADE_DESCRIPTION": "Channel !M! toomanyorbs:Virus and !M! toomanyorbs:Circuit. Add a Dazed into your draw pile."
+    "DESCRIPTION": "Gain !B! Block. NL Channel !M! toomanyorbs:Virus and toomanyorbs:Call it."
   },
 
   "toomanyorbs:Jackpot": {
     "NAME": "Jackpot",
-    "DESCRIPTION": "Channel X random orbs. NL Exhaust.",
-    "UPGRADE_DESCRIPTION": "Channel X+1 random orbs. NL Exhaust."
+    "DESCRIPTION": "Channel X random Orbs, then toomanyorbs:Call all your Orbs. NL Exhaust.",
+    "UPGRADE_DESCRIPTION": "Channel X+1 random Orbs. NL Exhaust."
   },
 
   "toomanyorbs:Scan": {
     "NAME": "Scan",
-    "DESCRIPTION": "Channel !M! random orb for each enemy.",
-    "UPGRADE_DESCRIPTION": "Channel !M! random orb for each enemy. Affected by Focus."
+    "DESCRIPTION": "Channel !M! random Orb for each enemy. NL Exhaust.",
+    "UPGRADE_DESCRIPTION": "Channel !M! random Orb for each enemy. Affected by Focus. NL Exhaust."
   },
 
   "toomanyorbs:Dematerialize": {
@@ -78,7 +68,12 @@
 
   "toomanyorbs:CreativeBurst": {
     "NAME": "Creative Burst",
-    "DESCRIPTION": "Gain !M! Focus, Channel 1 random Orb, Call it, Evoke it, then lose !M! Focus."
+    "DESCRIPTION": "Gain !M! Focus, Channel 1 random Orb, toomanyorbs:Call it, Evoke it, then lose !M! Focus. Add !toomanyorbs:S! *Blank in your discard pile."
+  },
+
+  "toomanyorbs:Blank": {
+    "NAME": "Blank",
+    "DESCRIPTION": "Unplayable. NL Ethereal. NL Whenever this card is drawn, lose 1 Focus."
   },
 
   "toomanyorbs:Launcher": {
@@ -94,17 +89,17 @@
 
   "toomanyorbs:Lacerate": {
     "NAME": "Lacerate",
-    "DESCRIPTION": "Deal !D! damage. Channel a toomanyorbs:Sharp and toomanyorbs:Call it."
+    "DESCRIPTION": "Deal !D! damage. Channel a toomanyorbs:Sharp."
   },
 
   "toomanyorbs:FullArsenal": {
     "NAME": "Full Arsenal",
-    "DESCRIPTION": "Can only be played if you have 3 or more unique Orbs. Deal !D! damage and apply !M! Lock-On."
+    "DESCRIPTION": "Can only be played if you have 4 or more unique Orbs. Deal !D! damage and apply !M! Lock-On."
   },
 
   "toomanyorbs:Accelerate": {
     "NAME": "Accelerate",
-    "DESCRIPTION": "Deal !D! damage. NL If you have an empty Orb slot, Channel !M! random orb. If not, gain [B]."
+    "DESCRIPTION": "Deal !D! damage. NL If you have an empty Orb slot, Channel !M! random Orb. If not, gain [B]."
   },
 
   "toomanyorbs:NestedLoops": {

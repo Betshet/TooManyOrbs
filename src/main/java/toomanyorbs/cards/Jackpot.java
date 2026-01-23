@@ -2,7 +2,7 @@ package toomanyorbs.cards;
 
 import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
-import toomanyorbs.actions.MayhemAction;
+import toomanyorbs.actions.JackpotAction;
 import toomanyorbs.util.CardStats;
 
 public class Jackpot extends BaseCard {
@@ -25,6 +25,6 @@ public class Jackpot extends BaseCard {
 
     @Override
     public void use(AbstractPlayer player, AbstractMonster monster) {
-        addToBot(new MayhemAction(player, this.energyOnUse, this.upgraded, this.freeToPlayOnce));
+        addToBot(new JackpotAction(player, this.energyOnUse, this.upgraded, this.freeToPlayOnce));
     }
 }

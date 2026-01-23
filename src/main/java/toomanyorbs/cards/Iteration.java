@@ -37,7 +37,7 @@ public class Iteration extends BaseCard {
         super(ID, info);
 
         setMagic(CHANNEL);
-        setCostUpgrade(0);
+        setExhaust(true, false);
     }
 
     @Override

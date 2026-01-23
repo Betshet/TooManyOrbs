@@ -5,18 +5,17 @@ import com.megacrit.cardcrawl.actions.defect.ChannelAction;
 import com.megacrit.cardcrawl.actions.utility.WaitAction;
 import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import com.megacrit.cardcrawl.core.Settings;
-import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
 import com.megacrit.cardcrawl.orbs.AbstractOrb;
 import com.megacrit.cardcrawl.ui.panels.EnergyPanel;
 
-public class MayhemAction extends AbstractGameAction {
+public class JackpotAction extends AbstractGameAction {
 
     private boolean freeToPlayOnce = false;
-    private AbstractPlayer p;
+    private final AbstractPlayer p;
     private int energyOnUse = -1;
-    private boolean upgraded;
+    private final boolean upgraded;
 
-    public MayhemAction(AbstractPlayer p, int energyOnUse, boolean upgraded, boolean freeToPlayOnce) {
+    public JackpotAction(AbstractPlayer p, int energyOnUse, boolean upgraded, boolean freeToPlayOnce) {
         this.p = p;
         this.duration = Settings.ACTION_DUR_XFAST;
         this.actionType = AbstractGameAction.ActionType.SPECIAL;
@@ -45,6 +44,13 @@ public class MayhemAction extends AbstractGameAction {
             if (!this.freeToPlayOnce)
                 this.p.energy.use(EnergyPanel.totalCount);
         }
+
+        for(AbstractOrb orb : p.orbs)
+        {
+            addToBot(new TriggerSpecificOrbPassiveAction(orb));
+            addToBot(new WaitAction(.1F));
+        }
+
         this.isDone = true;
     }
 }

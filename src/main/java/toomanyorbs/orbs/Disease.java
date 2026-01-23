@@ -40,7 +40,7 @@ public class Disease extends BaseOrb {
         this.channelAnimTimer = 0.5F;
     }
 
-    public void onEndOfTurn() {
+    public void onStartOfTurn() {
 
         AbstractCreature abstractMonster = AbstractDungeon.getRandomMonster();
         AbstractCreature abstractPlayer = AbstractDungeon.player;

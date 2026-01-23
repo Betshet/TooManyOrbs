@@ -1,6 +1,7 @@
 toomanyorbs\orbs\Toxic.class
 toomanyorbs\TMOOnChannelPatch$Locator.class
 toomanyorbs\util\CardStats.class
+toomanyorbs\actions\JackpotAction.class
 toomanyorbs\cards\BaseCard$QuickDynamicVariable.class
 toomanyorbs\powers\PathfindingPower.class
 toomanyorbs\orbs\Sharp.class
@@ -23,7 +24,6 @@ toomanyorbs\powers\NestedLoopsPower.class
 toomanyorbs\relics\SlotLeverRelic.class
 toomanyorbs\TMORecursionPatch$1.class
 toomanyorbs\actions\CallAction.class
-toomanyorbs\actions\MayhemAction.class
 toomanyorbs\cards\Pathfinding.class
 toomanyorbs\orbs\Static.class
 toomanyorbs\util\TriFunction.class
@@ -47,6 +47,7 @@ toomanyorbs\cards\Adaptability.class
 toomanyorbs\cards\NestedLoops.class
 toomanyorbs\TMORecursionPatch.class
 toomanyorbs\util\KeywordInfo.class
+toomanyorbs\cards\Blank.class
 toomanyorbs\potions\BasePotion.class
 toomanyorbs\actions\TriggerSpecificOrbEvokeAction.class
 toomanyorbs\util\TextureLoader.class

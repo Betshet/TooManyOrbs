@@ -1,15 +1,18 @@
 package toomanyorbs.orbs;
 
+import com.megacrit.cardcrawl.actions.animations.VFXAction;
 import com.megacrit.cardcrawl.actions.common.ApplyPowerAction;
 import com.megacrit.cardcrawl.actions.common.DrawCardAction;
 import com.megacrit.cardcrawl.actions.unique.DoublePoisonAction;
 import com.megacrit.cardcrawl.actions.unique.TriplePoisonAction;
 import com.megacrit.cardcrawl.core.AbstractCreature;
 import com.megacrit.cardcrawl.core.CardCrawlGame;
+import com.megacrit.cardcrawl.core.Settings;
 import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
 import com.megacrit.cardcrawl.localization.OrbStrings;
 import com.megacrit.cardcrawl.powers.LockOnPower;
 import com.megacrit.cardcrawl.powers.PoisonPower;
+import com.megacrit.cardcrawl.vfx.combat.OrbFlareEffect;
 
 import static toomanyorbs.TooManyOrbs.*;
 
@@ -44,6 +47,12 @@ public class Toxic extends BaseOrb {
                 )
         );
         updateDescription();
+
+        float speedTime = 0.6F / (float) AbstractDungeon.player.orbs.size();
+        if (Settings.FAST_MODE)
+            speedTime = 0.0F;
+
+        AbstractDungeon.actionManager.addToTop(new VFXAction(new OrbFlareEffect(this, OrbFlareEffect.OrbFlareColor.LIGHTNING), speedTime));
     }
 
     @Override

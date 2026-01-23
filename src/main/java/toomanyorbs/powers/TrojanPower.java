@@ -2,6 +2,8 @@ package toomanyorbs.powers;
 
 import com.megacrit.cardcrawl.actions.AbstractGameAction;
 import com.megacrit.cardcrawl.actions.common.DamageAllEnemiesAction;
+import com.megacrit.cardcrawl.actions.common.ReducePowerAction;
+import com.megacrit.cardcrawl.actions.common.RemoveSpecificPowerAction;
 import com.megacrit.cardcrawl.actions.defect.ChannelAction;
 import com.megacrit.cardcrawl.actions.defect.EvokeOrbAction;
 import com.megacrit.cardcrawl.actions.utility.UseCardAction;
@@ -48,6 +50,15 @@ public class TrojanPower extends BasePower {
             if (!AbstractDungeon.player.orbs.isEmpty()) {
                 addToBot(new CallAction(AbstractDungeon.player.orbs.get(0)));
             }
+        }
+    }
+
+    @Override
+    public void atEndOfRound() {
+        if (this.amount <= 1) {
+            this.addToBot(new RemoveSpecificPowerAction(this.owner, this.owner, POWER_ID));
+        } else {
+            this.addToBot(new ReducePowerAction(this.owner, this.owner, POWER_ID, 1));
         }
     }
 

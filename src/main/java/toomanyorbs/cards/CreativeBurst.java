@@ -2,9 +2,12 @@ package toomanyorbs.cards;
 
 import com.evacipated.cardcrawl.mod.stslib.actions.defect.EvokeSpecificOrbAction;
 import com.megacrit.cardcrawl.actions.common.ApplyPowerAction;
+import com.megacrit.cardcrawl.actions.common.MakeTempCardInDiscardAction;
 import com.megacrit.cardcrawl.actions.common.ReducePowerAction;
 import com.megacrit.cardcrawl.actions.defect.ChannelAction;
+import com.megacrit.cardcrawl.actions.unique.AddCardToDeckAction;
 import com.megacrit.cardcrawl.actions.utility.WaitAction;
+import com.megacrit.cardcrawl.cards.tempCards.Shiv;
 import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
 import com.megacrit.cardcrawl.monsters.AbstractMonster;
@@ -26,8 +29,9 @@ public class CreativeBurst extends BaseCard {
             2 //The card's base cost. -1 is X cost, -2 is no cost for unplayable cards like curses, or Reflex.
     );
 
-    private static final int FOCUSGAIN = 10;
-    private static final int UPG_FOCUSGAIN = 5;
+    private static final int FOCUSGAIN = 5;
+    private static final int UPG_FOCUSGAIN = 2;
+    private static final int STATUS_CARDS = 3;
 
 
 
@@ -35,7 +39,10 @@ public class CreativeBurst extends BaseCard {
         super(ID, info);
 
         setMagic(FOCUSGAIN,UPG_FOCUSGAIN);
+
+        setCustomVar("S", STATUS_CARDS);
         setRandomOrbCard(true);
+        this.cardsToPreview = new Blank();
     }
 
     @Override
@@ -55,6 +62,8 @@ public class CreativeBurst extends BaseCard {
         addToBot( new WaitAction(.1F));
 
         addToBot( new ReducePowerAction(player, player, "Focus", this.magicNumber));
-        System.out.println(AbstractDungeon.actionManager.actions);
+        addToBot( new WaitAction(.1F));
+
+        addToBot( new MakeTempCardInDiscardAction(new Blank(), STATUS_CARDS));
     }
 }

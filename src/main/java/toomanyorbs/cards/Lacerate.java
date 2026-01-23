@@ -27,7 +27,7 @@ public class Lacerate extends BaseCard {
             1 //The card's base cost. -1 is X cost, -2 is no cost for unplayable cards like curses, or Reflex.
     );
 
-    private static final int DAMAGE = 3;
+    private static final int DAMAGE = 2;
     private static final int UPG_DAMAGE = 3;
 
 
@@ -43,7 +43,5 @@ public class Lacerate extends BaseCard {
         addToBot(new WaitAction(.1F));
         AbstractOrb newOrb = new Sharp();
         addToBot(new ChannelAction(newOrb));
-        addToBot(new WaitAction(.1F));
-        addToBot(new CallAction(newOrb));
     }
 }

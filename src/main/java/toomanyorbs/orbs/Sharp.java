@@ -46,7 +46,7 @@ public class Sharp extends BaseOrb {
         float speedTime = 0.2F / (float)AbstractDungeon.player.orbs.size();
         if (Settings.FAST_MODE)
             speedTime = 0.0F;
-        AbstractDungeon.actionManager.addToBottom(new VFXAction(new OrbFlareEffect(this, OrbFlareEffect.OrbFlareColor.LIGHTNING), speedTime));
+        AbstractDungeon.actionManager.addToBottom(new VFXAction(new OrbFlareEffect(this, OrbFlareEffect.OrbFlareColor.FROST), speedTime));
 
 
         for(AbstractCard c : AbstractDungeon.player.discardPile.group) {

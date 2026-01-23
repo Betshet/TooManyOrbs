@@ -28,14 +28,14 @@ public class RandomAccessMemory_v2 extends BaseCard {
 
     public RandomAccessMemory_v2() {
         super(ID, info);
-        this.isEthereal = true;
+        this.setSelfRetain(true);
         this.setExhaust(true);
         setBlock(BLOCK,UPG_BLOCK);
     }
 
     public RandomAccessMemory_v2(int upgrades) {
         super(ID, info);
-        this.isEthereal = true;
+        this.setSelfRetain(true);
         this.setExhaust(true);
         setBlock(BLOCK,UPG_BLOCK);
 

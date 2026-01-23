@@ -2,7 +2,7 @@
   "${modID}:Disease": {
     "NAME": "Disease",
     "DESCRIPTION": [
-      "#yPassive: At the end of turn, apply #b",
+      "#yPassive: At the start of turn, apply #b",
       " #yVulnerable to a random enemy. NL #yEvoke: Gain #b",
       " #yStrength. At the end of turn, lose #b",
       " #yStrength."
@@ -12,7 +12,7 @@
   "${modID}:Rot": {
     "NAME": "Rot",
     "DESCRIPTION": [
-      "#yPassive: At the end of turn, apply #b",
+      "#yPassive: At the start of turn, apply #b",
       " #yWeak to a random enemy. NL #yEvoke: Gain #b",
       " #yDexterity. At the end of turn, lose #b",
       " #yDexterity."
@@ -23,7 +23,7 @@
     "NAME": "Leech",
     "DESCRIPTION": [
       "#yPassive: At the end of turn, deal #b",
-      " damage to a random enemy.  NL #yEvoke: Gain HP equal to the total unblocked damage dealt by this orb. Current damage : #b"
+      " damage to a random enemy.  NL #yEvoke: Gain HP equal to the total unblocked damage dealt by this orb."
     ]
   },
 

@@ -29,14 +29,14 @@ public class RandomAccessMemory_v3 extends BaseCard {
 
     public RandomAccessMemory_v3() {
         super(ID, info);
-        this.isEthereal = true;
+        this.setSelfRetain(true);
         this.setExhaust(true);
         setMagic(CHANNEL,UPG_CHANNEL);
     }
 
     public RandomAccessMemory_v3(int upgrades) {
         super(ID, info);
-        this.isEthereal = true;
+        this.setSelfRetain(true);
         this.setExhaust(true);
         setMagic(CHANNEL,UPG_CHANNEL);
 

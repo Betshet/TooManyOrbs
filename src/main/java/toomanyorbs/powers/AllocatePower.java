@@ -27,7 +27,6 @@ public class AllocatePower extends BasePower {
         for (int i = 0; i < this.amount; i++){
             addToBot(new ChannelAction(AbstractOrb.getRandomOrb(true)));
         }
-
     }
 
     public void updateDescription() {
