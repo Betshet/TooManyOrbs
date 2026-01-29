@@ -40,9 +40,7 @@ public class TMOGetRandomOrbPatch
         if(AbstractDungeon.player.hasRelic(SlotLeverRelic.getRelicID()))
         {
             SlotLeverRelic slotRelic = (SlotLeverRelic) AbstractDungeon.player.getRelic(SlotLeverRelic.getRelicID());
-            slotRelic.gainedEnergyThisTurn = true;
-            slotRelic.flash();
-            AbstractDungeon.player.gainEnergy(SlotLeverRelic.ENERGY_GAIN);
+            slotRelic.GainEnergy();
         }
     }
 

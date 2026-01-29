@@ -37,9 +37,13 @@ public class RandomAccessMemory_v1 extends BaseCard {
         super(ID, info);
         this.setSelfRetain(true);
         this.setExhaust(true);
-        setDamage(DAMAGE,UPG_DAMAGE);
 
+        this.upgraded = true;
         this.timesUpgraded = upgrades;
+        setDamage(DAMAGE + (UPG_DAMAGE * upgrades),UPG_DAMAGE);
+
+        this.name = cardStrings.NAME + "+" + this.timesUpgraded;
+        initializeTitle();
     }
 
     @Override
@@ -50,7 +54,6 @@ public class RandomAccessMemory_v1 extends BaseCard {
 
     @Override
     public void upgrade() {
-        upgradeMagicNumber(UPG_DAMAGE);
         upgradeDamage(UPG_DAMAGE);
         this.timesUpgraded++;
         this.upgraded = true;

@@ -1,5 +1,6 @@
 package toomanyorbs.cards;
 
+import com.megacrit.cardcrawl.actions.common.DrawCardAction;
 import com.megacrit.cardcrawl.actions.common.GainEnergyAction;
 import com.megacrit.cardcrawl.actions.defect.ChannelAction;
 import com.megacrit.cardcrawl.actions.defect.IncreaseMaxOrbAction;
@@ -38,9 +39,13 @@ public class RandomAccessMemory_v3 extends BaseCard {
         super(ID, info);
         this.setSelfRetain(true);
         this.setExhaust(true);
-        setMagic(CHANNEL,UPG_CHANNEL);
 
+        this.upgraded = true;
         this.timesUpgraded = upgrades;
+        setMagic(CHANNEL + (UPG_CHANNEL * upgrades),UPG_CHANNEL);
+
+        this.name = cardStrings.NAME + "+" + this.timesUpgraded;
+        initializeTitle();
     }
 
     @Override
@@ -49,10 +54,7 @@ public class RandomAccessMemory_v3 extends BaseCard {
         addToBot(new GainEnergyAction(1) );
         if(this.upgraded)
         {
-            for (int i = 0; i < magicNumber; i++)
-            {
-                addToBot((new IncreaseMaxOrbAction(this.magicNumber)));
-            }
+            addToBot((new DrawCardAction(this.magicNumber)));
         }
     }
 

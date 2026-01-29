@@ -5,6 +5,7 @@ import com.megacrit.cardcrawl.actions.common.GainBlockAction;
 import com.megacrit.cardcrawl.actions.common.MakeTempCardInDrawPileAction;
 import com.megacrit.cardcrawl.actions.defect.ChannelAction;
 import com.megacrit.cardcrawl.actions.unique.AddCardToDeckAction;
+import com.megacrit.cardcrawl.cards.AbstractCard;
 import com.megacrit.cardcrawl.cards.status.Dazed;
 import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
@@ -41,7 +42,6 @@ public class Hack extends BaseCard {
         super(ID, info);
         setBlock(BLOCK,UPG_BLOCK);
         setMagic(CHANNEL);
-        setExhaust(true);
     }
 
     @Override
@@ -49,8 +49,16 @@ public class Hack extends BaseCard {
 
         addToBot(new GainBlockAction(player, this.block));
 
-        AbstractOrb newOrb = new Virus();
-        addToBot(new ChannelAction(newOrb));
-        addToBot(new CallAction(newOrb));
+        if(!player.hasEmptyOrb())
+        {
+            AbstractOrb newOrb = new Virus();
+            addToBot(new ChannelAction(newOrb));
+        }
+    }
+
+    @Override
+    public void triggerOnGlowCheck() {
+        this.glowColor = !AbstractDungeon.player.hasEmptyOrb() ?
+                AbstractCard.GOLD_BORDER_GLOW_COLOR : AbstractCard.BLUE_BORDER_GLOW_COLOR;
     }
 }

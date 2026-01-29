@@ -37,9 +37,13 @@ public class RandomAccessMemory_v2 extends BaseCard {
         super(ID, info);
         this.setSelfRetain(true);
         this.setExhaust(true);
-        setBlock(BLOCK,UPG_BLOCK);
 
+        this.upgraded = true;
         this.timesUpgraded = upgrades;
+        setBlock(BLOCK + (UPG_BLOCK * upgrades),UPG_BLOCK);
+
+        this.name = cardStrings.NAME + "+" + this.timesUpgraded;
+        initializeTitle();
     }
 
     @Override

@@ -9,6 +9,7 @@ import com.megacrit.cardcrawl.core.CardCrawlGame;
 import com.megacrit.cardcrawl.core.Settings;
 import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
 import com.megacrit.cardcrawl.localization.OrbStrings;
+import com.megacrit.cardcrawl.monsters.AbstractMonster;
 import com.megacrit.cardcrawl.orbs.AbstractOrb;
 import com.megacrit.cardcrawl.powers.FocusPower;
 import com.megacrit.cardcrawl.powers.LockOnPower;
@@ -18,6 +19,7 @@ import toomanyorbs.powers.CircuitPower;
 import java.util.ArrayList;
 
 import static com.megacrit.cardcrawl.dungeons.AbstractDungeon.actionManager;
+import static com.megacrit.cardcrawl.dungeons.AbstractDungeon.getRandomMonster;
 import static toomanyorbs.TooManyOrbs.*;
 
 public class Virus extends BaseOrb {
@@ -41,16 +43,15 @@ public class Virus extends BaseOrb {
 
     public void onStartOfTurn() {
 
-        for (AbstractCreature monster : AbstractDungeon.getMonsters().monsters)
-        {
-            AbstractDungeon.actionManager.addToTop(
-                    new ApplyPowerAction(
-                            monster,
-                            AbstractDungeon.player,
-                            new LockOnPower(monster, passiveAmount)
-                    )
-            );
-        }
+        AbstractMonster randomMonster = AbstractDungeon.getRandomMonster();
+        AbstractDungeon.actionManager.addToTop(
+                new ApplyPowerAction(
+                        randomMonster,
+                        AbstractDungeon.player,
+                        new LockOnPower(randomMonster, this.passiveAmount)
+                )
+        );
+
 
         float speedTime = 0.6F / (float) AbstractDungeon.player.orbs.size();
         if (Settings.FAST_MODE)

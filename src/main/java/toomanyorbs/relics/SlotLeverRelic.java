@@ -36,4 +36,20 @@ public class SlotLeverRelic extends BaseRelic{
     public String getUpdatedDescription() {
         return DESCRIPTIONS[0];
     }
+
+    public void GainEnergy()
+    {
+        if(!this.gainedEnergyThisTurn)
+        {
+            this.gainedEnergyThisTurn = true;
+            this.flash();
+            AbstractDungeon.player.gainEnergy(SlotLeverRelic.ENERGY_GAIN);
+        }
+    }
+
+    @Override
+    public void atTurnStart() {
+        super.atTurnStart();
+        this.gainedEnergyThisTurn = false;
+    }
 }

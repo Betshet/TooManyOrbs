@@ -18,7 +18,7 @@
   "toomanyorbs:RandomAccessMemory_v3": {
     "NAME": "RAM",
     "DESCRIPTION": "Retain. NL Gain [B].  Can be upgraded any number of times. NL Exhaust.",
-    "UPGRADE_DESCRIPTION": "Retain. NL Gain [B]. Gain !M! Orb slots. Can be upgraded any number of times. NL Exhaust."
+    "UPGRADE_DESCRIPTION": "Retain. NL Gain [B]. Draw !M! cards. Can be upgraded any number of times. NL Exhaust."
   },
 
   "toomanyorbs:Adaptability": {
@@ -35,13 +35,13 @@
 
   "toomanyorbs:Hack": {
     "NAME": "Hack",
-    "DESCRIPTION": "Gain !B! Block. NL Channel !M! toomanyorbs:Virus and toomanyorbs:Call it."
+    "DESCRIPTION": "Gain !B! Block. NL If you have no empty Orb slots, Channel !M! toomanyorbs:Virus."
   },
 
   "toomanyorbs:Jackpot": {
     "NAME": "Jackpot",
     "DESCRIPTION": "Channel X random Orbs, then toomanyorbs:Call all your Orbs. NL Exhaust.",
-    "UPGRADE_DESCRIPTION": "Channel X+1 random Orbs. NL Exhaust."
+    "UPGRADE_DESCRIPTION": "Channel X+1 random Orbs, then toomanyorbs:Call all your Orbs. NL Exhaust."
   },
 
   "toomanyorbs:Scan": {
@@ -83,7 +83,7 @@
 
   "toomanyorbs:Trojan": {
     "NAME": "Trojan",
-    "DESCRIPTION": "This turn, when you play a Skill, Channel a random Orb. When you play an Attack, toomanyorbs:Call your next Orb."
+    "DESCRIPTION": "This turn, when you play a Skill, Channel a random Orb."
 
   },
 
@@ -99,7 +99,7 @@
 
   "toomanyorbs:Accelerate": {
     "NAME": "Accelerate",
-    "DESCRIPTION": "Deal !D! damage. NL If you have an empty Orb slot, Channel !M! random Orb. If not, gain [B]."
+    "DESCRIPTION": "Deal !D! damage. NL If you have an empty Orb slot, Channel !M! random Orb."
   },
 
   "toomanyorbs:NestedLoops": {

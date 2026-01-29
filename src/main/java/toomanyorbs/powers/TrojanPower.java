@@ -22,7 +22,7 @@ import static toomanyorbs.TooManyOrbs.makeID;
 public class TrojanPower extends BasePower {
     public static final String POWER_ID = makeID("TrojanPower");
     private static final PowerType TYPE = PowerType.BUFF;
-    private static final boolean TURN_BASED = true;
+    private static final boolean TURN_BASED = false;
 
 
     //The only thing TURN_BASED controls is the color of the number on the power icon.
@@ -45,24 +45,14 @@ public class TrojanPower extends BasePower {
                 addToBot( new ChannelAction(AbstractOrb.getRandomOrb(true)));
             }
         }
-        else if(card.type == AbstractCard.CardType.ATTACK)
-        {
-            if (!AbstractDungeon.player.orbs.isEmpty()) {
-                addToBot(new CallAction(AbstractDungeon.player.orbs.get(0)));
-            }
-        }
     }
 
     @Override
     public void atEndOfRound() {
-        if (this.amount <= 1) {
-            this.addToBot(new RemoveSpecificPowerAction(this.owner, this.owner, POWER_ID));
-        } else {
-            this.addToBot(new ReducePowerAction(this.owner, this.owner, POWER_ID, 1));
-        }
+        this.addToBot(new RemoveSpecificPowerAction(this.owner, this.owner, POWER_ID));
     }
 
     public void updateDescription() {
-        this.description = DESCRIPTIONS[0] + amount + DESCRIPTIONS[1] + amount + DESCRIPTIONS[2];
+        this.description = DESCRIPTIONS[0] + amount + DESCRIPTIONS[1];
     }
 }

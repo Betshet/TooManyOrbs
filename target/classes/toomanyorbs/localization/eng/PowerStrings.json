@@ -44,13 +44,12 @@
     "NAME": "Trojan",
     "DESCRIPTIONS": [
       "When you play a Skill, #yChannel #b",
-      " random Orbs. When you play an Attack, #yCall your next Orb #b",
-      " times."
+      " random Orbs."
     ]
   },
 
   "toomanyorbs:NestedLoopsPower": {
-    "NAME": "NestedLoopsPower",
+    "NAME": "Nested Loops",
     "DESCRIPTIONS": [
       "At the start of your turn, add #b",
       " #yLoop to your draw pile."

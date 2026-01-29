@@ -47,7 +47,7 @@
     "NAME": "Virus",
     "DESCRIPTION": [
       "#yPassive: At the start of turn, apply #b",
-      " #yLock-On to all enemies. NL #yEvoke: Draw a card."
+      " #yLock-On to a random enemy. NL #yEvoke: Draw a card."
     ]
   },
 
@@ -78,7 +78,7 @@
     "NAME": "Random Access Memory",
     "DESCRIPTION": [
       "#yPassive: At the start of turn, add #b",
-      " #yRAM to your hand. NL #yEvoke: Upgrade all #yRAM in hand."
+      " #yRAM to your hand. NL #yEvoke: Upgrade all #yRAM in hand. NL #yFocus upgrades the #yRAM cards created by this orb."
     ]
   }
 }

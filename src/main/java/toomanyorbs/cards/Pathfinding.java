@@ -28,19 +28,12 @@ public class Pathfinding extends BaseCard {
 
     public Pathfinding() {
         super(ID, info);
-
+        this.upgInnate = true;
         setMagic(CHANNEL);
     }
 
     @Override
     public void use(AbstractPlayer player, AbstractMonster monster) {
         addToBot( new ApplyPowerAction(player, player, new PathfindingPower(player, this.magicNumber)));
-    }
-
-    @Override
-    public void upgrade() {
-        super.upgrade();
-        if(!upgraded)
-            setInnate(true);
     }
 }

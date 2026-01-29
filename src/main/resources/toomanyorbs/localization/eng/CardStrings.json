@@ -18,7 +18,7 @@
   "${modID}:RandomAccessMemory_v3": {
     "NAME": "RAM",
     "DESCRIPTION": "Retain. NL Gain [B].  Can be upgraded any number of times. NL Exhaust.",
-    "UPGRADE_DESCRIPTION": "Retain. NL Gain [B]. Gain !M! Orb slots. Can be upgraded any number of times. NL Exhaust."
+    "UPGRADE_DESCRIPTION": "Retain. NL Gain [B]. Draw !M! cards. Can be upgraded any number of times. NL Exhaust."
   },
 
   "${modID}:Adaptability": {
@@ -35,13 +35,13 @@
 
   "${modID}:Hack": {
     "NAME": "Hack",
-    "DESCRIPTION": "Gain !B! Block. NL Channel !M! ${modID}:Virus and ${modID}:Call it."
+    "DESCRIPTION": "Gain !B! Block. NL If you have no empty Orb slots, Channel !M! ${modID}:Virus."
   },
 
   "${modID}:Jackpot": {
     "NAME": "Jackpot",
     "DESCRIPTION": "Channel X random Orbs, then ${modID}:Call all your Orbs. NL Exhaust.",
-    "UPGRADE_DESCRIPTION": "Channel X+1 random Orbs. NL Exhaust."
+    "UPGRADE_DESCRIPTION": "Channel X+1 random Orbs, then ${modID}:Call all your Orbs. NL Exhaust."
   },
 
   "${modID}:Scan": {
@@ -83,7 +83,7 @@
 
   "${modID}:Trojan": {
     "NAME": "Trojan",
-    "DESCRIPTION": "This turn, when you play a Skill, Channel a random Orb. When you play an Attack, ${modID}:Call your next Orb."
+    "DESCRIPTION": "This turn, when you play a Skill, Channel a random Orb."
 
   },
 
@@ -99,7 +99,7 @@
 
   "${modID}:Accelerate": {
     "NAME": "Accelerate",
-    "DESCRIPTION": "Deal !D! damage. NL If you have an empty Orb slot, Channel !M! random Orb. If not, gain [B]."
+    "DESCRIPTION": "Deal !D! damage. NL If you have an empty Orb slot, Channel !M! random Orb."
   },
 
   "${modID}:NestedLoops": {

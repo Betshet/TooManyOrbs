@@ -44,18 +44,16 @@ public class RAM extends BaseOrb {
             speedTime = 0.0F;
         AbstractDungeon.actionManager.addToBottom(new VFXAction(new OrbFlareEffect(this, OrbFlareEffect.OrbFlareColor.PLASMA), speedTime));
 
-        for(int i = 0; i < this.passiveAmount; i++) {
-            switch (AbstractDungeon.cardRandomRng.random(0, 2)) {
-                case 0:
-                    actionManager.addToBottom(new MakeTempCardInHandAction(new RandomAccessMemory_v1(), 1));
-                    break;
-                case 1:
-                    actionManager.addToBottom(new MakeTempCardInHandAction(new RandomAccessMemory_v2(), 1));
-                    break;
-                case 2:
-                    actionManager.addToBottom(new MakeTempCardInHandAction(new RandomAccessMemory_v3(), 1));
-                    break;
-            }
+        switch (AbstractDungeon.cardRandomRng.random(0, 2)) {
+            case 0:
+                actionManager.addToBottom(new MakeTempCardInHandAction(new RandomAccessMemory_v1(this.passiveAmount), 1));
+                break;
+            case 1:
+                actionManager.addToBottom(new MakeTempCardInHandAction(new RandomAccessMemory_v2(this.passiveAmount), 1));
+                break;
+            case 2:
+                actionManager.addToBottom(new MakeTempCardInHandAction(new RandomAccessMemory_v3(this.passiveAmount), 1));
+                break;
         }
 
         updateDescription();
@@ -64,7 +62,7 @@ public class RAM extends BaseOrb {
     @Override
     public void updateDescription() {
         applyFocus();
-        this.description = DESC[0] + this.passiveAmount + DESC[1];
+        this.description = DESC[0] + 1 + DESC[1];
     }
 
     @Override
